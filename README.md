@@ -23,4 +23,4 @@ I build data pipelines with Python and SQL: extracting data from files and APIs,
 
 ### Connect
 
-[LinkedIn](https://www.linkedin.com/in/manojkumar-reddy)
+[LinkedIn](https://www.linkedin.com/in/manojkumar-reddy-489785344)
